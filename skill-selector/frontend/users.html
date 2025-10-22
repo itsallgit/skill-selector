@@ -34,43 +34,9 @@
   <script>
     async function loadUsers(){
       const listEl=document.getElementById('usersList');
-      try {
-        const base = window.location.origin + window.location.pathname.replace(/\/[^/]*$/, '/');
-        const resp = await fetch(base + 'users-master.json?_=' + Date.now());
-        if(!resp.ok) throw new Error('Status '+resp.status);
-        let users = [];
-        try { users = await resp.json(); } catch { users = []; }
-        if(!Array.isArray(users) || users.length===0){
-          listEl.innerHTML = '<div class="empty">No users have been created yet.</div>';
-          document.getElementById('usersCount').textContent='Users (0)';
-          return;
-        }
-        // Fetch each user's skills file to count L3 selections (optional optimization: parallel with Promise.all)
-        const rows=[];
-        for(const u of users){
-          let count='0';
-          if(u.skillsFile){
-            try {
-              const skillsResp = await fetch(base + u.skillsFile);
-              if(skillsResp.ok){
-                const data = await skillsResp.json();
-                // Handle both old format (array) and new format (object with selectedSkills)
-                const skillsData = data.selectedSkills || data;
-                // Count all level 3 nodes
-                let c=0; (skillsData||[]).forEach(l1=> (l1.skills||[]).forEach(l2=> (l2.skills||[]).forEach(l3=> { if(l3.level===3) c++; })));
-                count = String(c);
-              }
-            } catch(_){}
-          }
-          rows.push(`<div class="user-row"><span class="user-email">${u.email}</span><span class="badge" title="Selected Skills">${count}</span></div>`);
-        }
-        listEl.innerHTML = rows.join('');
-        document.getElementById('usersCount').textContent='Users ('+users.length+')';
-        document.getElementById('lastUpdated').textContent='Updated '+ new Date().toLocaleString();
-      } catch (e){
-        listEl.innerHTML = '<div class="empty">Failed to load users.</div>';
-        console.error('Failed to load users', e);
-      }
+      listEl.innerHTML = '<div class="empty">User listing is not available.<br><br>Without the users-master.json file, the application cannot enumerate all users. Each user\'s skills are stored individually at <code>users/&lt;email&gt;.json</code> and can be accessed directly by entering their email on the main page.<br><br>To restore user listing functionality, you would need to implement an API or use AWS SDK to list objects in the S3 bucket.</div>';
+      document.getElementById('usersCount').textContent='Users';
+      document.getElementById('lastUpdated').textContent='';
     }
     loadUsers();
   </script>

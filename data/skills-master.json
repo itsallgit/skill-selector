@@ -1,651 +1,905 @@
 [
   {
-    "id": "L1VX34BJ",
+    "id": "L1AIINAX",
     "level": 1,
-    "title": "Technology",
-    "description": "Expertise in technology strategy, implementation, and digital transformation initiatives. Includes enterprise architecture, system integration, and emerging technology adoption.",
+    "title": "Engineering Strategy, Architecture & Execution",
+    "description": "Comprehensive engineering capabilities spanning strategic planning, architecture design, modernisation, and delivery execution. Encompasses application and data strategies, cloud adoption, solution architecture, platform design, API ecosystems, and AI-enabled engineering approaches to drive business outcomes.",
     "skills": [
       {
-        "id": "L2ZG2HTE",
+        "id": "L25PJVZM",
         "level": 2,
-        "title": "Digital Strategy",
-        "description": "Strategic planning and roadmap development for digital transformation initiatives and technology adoption.",
+        "title": "Application, Integration & Data Modernisation Strategy",
+        "description": "Help clients clarify and future-proof their technology landscape by designing integrated tech, integration, and data strategies that reduce ambiguity, mitigate risk, and ensure initiatives are sequenced for maximum business impact.",
         "skills": [
           {
-            "id": "L3B1Q56G",
+            "id": "L3OFP4CG",
             "level": 3,
-            "title": "Digital Transformation Planning",
-            "description": "Developing comprehensive strategies for organizational digital transformation including technology roadmaps, change management, and ROI analysis."
+            "title": "Application & Integration Strategy",
+            "description": "Designing end-to-end integration patterns, system interoperability, and tech stack evolution",
+            "skills": [
+              {
+                "id": "L4UUMSJP",
+                "level": 4,
+                "title": "MuleSoft Anypoint Platform",
+                "description": "Enterprise integration and API management platform"
+              },
+              {
+                "id": "L43GOR2C",
+                "level": 4,
+                "title": "Apache Camel",
+                "description": "Open-source integration framework"
+              },
+              {
+                "id": "L447H4RN",
+                "level": 4,
+                "title": "Dell Boomi",
+                "description": "Cloud-based integration platform as a service"
+              },
+              {
+                "id": "L40R083F",
+                "level": 4,
+                "title": "WSO2 Enterprise Integrator",
+                "description": "Open-source integration platform"
+              }
+            ]
           },
           {
-            "id": "L3RN0LZY",
+            "id": "L3PY79UU",
             "level": 3,
-            "title": "Technology Architecture Design",
-            "description": "Designing scalable technology architectures that support business objectives and enable future growth and innovation."
+            "title": "Data Strategy & Governance",
+            "description": "Align data architecture and pipelines with business outcomes",
+            "skills": [
+              {
+                "id": "L4DSFM5B",
+                "level": 4,
+                "title": "Collibra",
+                "description": "Data governance and catalog platform"
+              },
+              {
+                "id": "L4HTUYGL",
+                "level": 4,
+                "title": "Alation",
+                "description": "Data catalog and governance tool"
+              },
+              {
+                "id": "L4UEPWRG",
+                "level": 4,
+                "title": "Informatica Data Governance",
+                "description": "Enterprise data governance solution"
+              },
+              {
+                "id": "L4MUD832",
+                "level": 4,
+                "title": "Apache Atlas",
+                "description": "Open-source data governance framework"
+              }
+            ]
           },
           {
-            "id": "L3TZ65JM",
+            "id": "L3TT9OYU",
             "level": 3,
-            "title": "Digital Operating Model Design",
-            "description": "Developing new operating models that leverage digital technologies to improve efficiency, agility, and customer experience."
-          },
-          {
-            "id": "L36CUBVK",
-            "level": 3,
-            "title": "Technology Vendor Assessment",
-            "description": "Evaluating and selecting technology vendors, platforms, and solutions that align with strategic objectives and technical requirements."
+            "title": "Roadmap Development & Sequencing",
+            "description": "Define initiatives, prioritisation, and sequencing for delivery"
           }
         ]
       },
       {
-        "id": "L2B5980F",
+        "id": "L29OUCH1",
         "level": 2,
-        "title": "Cloud Solutions",
-        "description": "Cloud platform architecture, migration strategies, and cloud-native application development and deployment.",
+        "title": "Cloud, Network & Platform Modernisation Strategy",
+        "description": "Guide clients through cloud adoption and legacy modernisation by designing migration strategies, hybrid models, and cost/performance optimisations to unlock efficiency, scalability, and agility.",
         "skills": [
           {
-            "id": "L31C0VU2",
+            "id": "L3YMKMII",
             "level": 3,
             "title": "Cloud Migration Strategy",
-            "description": "Planning and executing migration of legacy systems and applications to cloud platforms with minimal disruption and maximum efficiency.",
+            "description": "Assess cloud readiness, design migration patterns and hybrid model",
             "skills": [
               {
-                "id": "L430BJSR",
+                "id": "L46PJWSJ",
                 "level": 4,
-                "title": "AWS",
-                "description": "Amazon Web Services cloud platform"
+                "title": "AWS Migration Hub",
+                "description": "AWS migration tracking and orchestration"
               },
               {
-                "id": "L4JVG90F",
+                "id": "L4SM7QNJ",
                 "level": 4,
-                "title": "Azure",
-                "description": "Microsoft Azure cloud platform"
+                "title": "Azure Migrate",
+                "description": "Azure migration assessment and tools"
               },
               {
-                "id": "L4AU1MHN",
+                "id": "L4TPJRRG",
                 "level": 4,
-                "title": "Google Cloud",
-                "description": "Google Cloud Platform (GCP)"
+                "title": "CloudEndure",
+                "description": "Automated lift-and-shift migration tool"
               },
               {
-                "id": "L4MUQ61L",
+                "id": "L44HFTQC",
                 "level": 4,
-                "title": "Oracle Cloud",
-                "description": "Oracle Cloud Infrastructure"
+                "title": "VMware HCX",
+                "description": "Hybrid cloud migration platform"
               }
             ]
           },
           {
-            "id": "L387LN3G",
+            "id": "L3V6358U",
             "level": 3,
-            "title": "Multi-Cloud Architecture",
-            "description": "Designing and implementing solutions that span multiple cloud providers to optimize performance, cost, and risk management.",
-            "skills": [
-              {
-                "id": "L4X0A2CQ",
-                "level": 4,
-                "title": "AWS",
-                "description": "Amazon Web Services cloud platform"
-              },
-              {
-                "id": "L4MG1CCA",
-                "level": 4,
-                "title": "Azure",
-                "description": "Microsoft Azure cloud platform"
-              },
-              {
-                "id": "L4YBWWGA",
-                "level": 4,
-                "title": "Google Cloud",
-                "description": "Google Cloud Platform (GCP)"
-              },
-              {
-                "id": "L4ALNXVK",
-                "level": 4,
-                "title": "Kubernetes",
-                "description": "Container orchestration platform"
-              },
-              {
-                "id": "L46RAPNZ",
-                "level": 4,
-                "title": "Terraform",
-                "description": "Infrastructure as Code tool"
-              }
-            ]
+            "title": "Modernisation Advisory",
+            "description": "Recommend modernisation approaches for legacy apps and infrastructure"
           },
           {
-            "id": "L3D7NJQB",
+            "id": "L3UIM7G5",
             "level": 3,
-            "title": "Cloud Security Implementation",
-            "description": "Implementing comprehensive security frameworks for cloud environments including identity management, data protection, and compliance.",
+            "title": "Cloud Economics & Performance Advisory",
+            "description": "Advise on cloud cost optimisation and performance trade-offs",
             "skills": [
               {
-                "id": "L4ELA7A9",
-                "level": 4,
-                "title": "AWS IAM",
-                "description": "AWS Identity and Access Management"
-              },
-              {
-                "id": "L46LDMUD",
-                "level": 4,
-                "title": "Azure AD",
-                "description": "Azure Active Directory"
-              },
-              {
-                "id": "L4U4A8AD",
-                "level": 4,
-                "title": "Cloud Security Posture Management",
-                "description": "CSPM tools and practices"
-              },
-              {
-                "id": "L4D6A4W3",
-                "level": 4,
-                "title": "Zero Trust Architecture",
-                "description": "Zero Trust security frameworks"
-              }
-            ]
-          },
-          {
-            "id": "L37KY8K1",
-            "level": 3,
-            "title": "Cloud Cost Optimization",
-            "description": "Analyzing and optimizing cloud resource usage and costs through monitoring, automation, and architectural improvements.",
-            "skills": [
-              {
-                "id": "L4CAY19K",
+                "id": "L4LHMBIP",
                 "level": 4,
                 "title": "AWS Cost Explorer",
-                "description": "AWS cost management tool"
+                "description": "AWS cost analysis and forecasting"
               },
               {
-                "id": "L4HLXBCK",
+                "id": "L4FP3ZMC",
+                "level": 4,
+                "title": "CloudHealth by VMware",
+                "description": "Multi-cloud cost management platform"
+              },
+              {
+                "id": "L4OC09BV",
+                "level": 4,
+                "title": "Cloudability",
+                "description": "Cloud financial management tool"
+              },
+              {
+                "id": "L4YOM1Y7",
                 "level": 4,
                 "title": "Azure Cost Management",
-                "description": "Azure cost optimization tools"
-              },
-              {
-                "id": "L48Z6945",
-                "level": 4,
-                "title": "FinOps",
-                "description": "Financial operations practices"
-              }
-            ]
-          },
-          {
-            "id": "L3227QAX",
-            "level": 3,
-            "title": "Serverless Architecture",
-            "description": "Designing and implementing serverless solutions using functions-as-a-service and event-driven architectures for scalable applications.",
-            "skills": [
-              {
-                "id": "L4U3FUDX",
-                "level": 4,
-                "title": "AWS Lambda",
-                "description": "AWS serverless compute service"
-              },
-              {
-                "id": "L4HQYXHF",
-                "level": 4,
-                "title": "Azure Functions",
-                "description": "Azure serverless compute platform"
-              },
-              {
-                "id": "L4L60597",
-                "level": 4,
-                "title": "Google Cloud Functions",
-                "description": "GCP serverless platform"
-              },
-              {
-                "id": "L4YAC3T1",
-                "level": 4,
-                "title": "API Gateway",
-                "description": "API management and gateway services"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "L1Z39DT0",
-    "level": 1,
-    "title": "Business Process Consulting",
-    "description": "Optimization of business processes, workflow automation, and operational excellence initiatives to improve efficiency and effectiveness.",
-    "skills": [
-      {
-        "id": "L2XCHJ14",
-        "level": 2,
-        "title": "Process Improvement",
-        "description": "Analysis and optimization of existing business processes to eliminate waste, reduce costs, and improve quality.",
-        "skills": [
-          {
-            "id": "L3731GQ3",
-            "level": 3,
-            "title": "Lean Six Sigma Implementation",
-            "description": "Applying Lean Six Sigma methodologies to identify inefficiencies, reduce waste, and improve process quality and performance."
-          },
-          {
-            "id": "L3B21UFJ",
-            "level": 3,
-            "title": "Business Process Reengineering",
-            "description": "Fundamental redesign of business processes to achieve dramatic improvements in performance, quality, and customer satisfaction."
-          },
-          {
-            "id": "L3U12F6A",
-            "level": 3,
-            "title": "Workflow Automation Design",
-            "description": "Designing and implementing automated workflows using technology to streamline operations and reduce manual intervention."
-          },
-          {
-            "id": "L328Y0HE",
-            "level": 3,
-            "title": "Performance Metrics Development",
-            "description": "Creating comprehensive performance measurement systems including KPIs, dashboards, and reporting frameworks."
-          },
-          {
-            "id": "L34TCX9W",
-            "level": 3,
-            "title": "Change Management",
-            "description": "Managing organizational change initiatives including stakeholder engagement, communication strategies, and resistance management."
-          }
-        ]
-      },
-      {
-        "id": "L201YZ9T",
-        "level": 2,
-        "title": "Operations Excellence",
-        "description": "Implementing operational excellence frameworks, quality management systems, and continuous improvement methodologies.",
-        "skills": [
-          {
-            "id": "L3SZMHB8",
-            "level": 3,
-            "title": "Quality Management Systems",
-            "description": "Implementing and maintaining quality management systems including ISO standards, quality audits, and continuous improvement processes."
-          },
-          {
-            "id": "L30YS6FG",
-            "level": 3,
-            "title": "Supply Chain Optimization",
-            "description": "Optimizing supply chain operations including vendor management, inventory optimization, and logistics improvement initiatives."
-          },
-          {
-            "id": "L31WVUSS",
-            "level": 3,
-            "title": "Risk Management Framework",
-            "description": "Developing comprehensive risk management frameworks including risk assessment, mitigation strategies, and compliance monitoring."
-          },
-          {
-            "id": "L3DSNDAJ",
-            "level": 3,
-            "title": "Customer Experience Optimization",
-            "description": "Improving customer experience through journey mapping, touchpoint optimization, and customer feedback integration."
-          },
-          {
-            "id": "L35VPJFU",
-            "level": 3,
-            "title": "Data-Driven Decision Making",
-            "description": "Implementing analytics and reporting systems to support evidence-based decision making and performance monitoring."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "L19E99GG",
-    "level": 1,
-    "title": "Data Analytics & Intelligence",
-    "description": "Advanced analytics, business intelligence, machine learning, and data science capabilities to drive insights and business value.",
-    "skills": [
-      {
-        "id": "L208WCXX",
-        "level": 2,
-        "title": "Business Intelligence",
-        "description": "Development and implementation of business intelligence solutions including data warehousing, reporting, and visualization.",
-        "skills": [
-          {
-            "id": "L3KHEK9Z",
-            "level": 3,
-            "title": "Data Warehouse Design",
-            "description": "Designing and implementing enterprise data warehouses including dimensional modeling, ETL processes, and data governance frameworks.",
-            "skills": [
-              {
-                "id": "L4KB2KVV",
-                "level": 4,
-                "title": "Snowflake",
-                "description": "Cloud data warehouse platform"
-              },
-              {
-                "id": "L4B5H9YQ",
-                "level": 4,
-                "title": "Amazon Redshift",
-                "description": "AWS data warehouse service"
-              },
-              {
-                "id": "L428QYNC",
-                "level": 4,
-                "title": "Azure Synapse",
-                "description": "Azure analytics service"
-              },
-              {
-                "id": "L4R24ST8",
-                "level": 4,
-                "title": "Google BigQuery",
-                "description": "GCP data warehouse"
-              },
-              {
-                "id": "L4N7SGZ0",
-                "level": 4,
-                "title": "dbt",
-                "description": "Data build tool"
-              }
-            ]
-          },
-          {
-            "id": "L3WCCKFM",
-            "level": 3,
-            "title": "Advanced Analytics Reporting",
-            "description": "Creating sophisticated reporting solutions with interactive dashboards, automated insights, and self-service analytics capabilities.",
-            "skills": [
-              {
-                "id": "L4RWX8L3",
-                "level": 4,
-                "title": "Power BI",
-                "description": "Microsoft business analytics tool"
-              },
-              {
-                "id": "L4D8X1WR",
-                "level": 4,
-                "title": "Tableau",
-                "description": "Data visualization platform"
-              },
-              {
-                "id": "L4V49DRE",
-                "level": 4,
-                "title": "Qlik",
-                "description": "Business intelligence platform"
-              },
-              {
-                "id": "L4VNE9U6",
-                "level": 4,
-                "title": "Looker",
-                "description": "Business intelligence software"
-              }
-            ]
-          },
-          {
-            "id": "L3D3N8E6",
-            "level": 3,
-            "title": "Data Visualization Strategy",
-            "description": "Developing comprehensive data visualization strategies including tool selection, design standards, and user experience optimization.",
-            "skills": [
-              {
-                "id": "L4CYY0JA",
-                "level": 4,
-                "title": "Power BI",
-                "description": "Microsoft business analytics tool"
-              },
-              {
-                "id": "L4YDLHXB",
-                "level": 4,
-                "title": "Tableau",
-                "description": "Data visualization platform"
-              },
-              {
-                "id": "L44V1ZYE",
-                "level": 4,
-                "title": "D3.js",
-                "description": "JavaScript visualization library"
-              },
-              {
-                "id": "L4X0CS0C",
-                "level": 4,
-                "title": "Plotly",
-                "description": "Interactive graphing library"
-              }
-            ]
-          },
-          {
-            "id": "L3BLDM2K",
-            "level": 3,
-            "title": "Performance Analytics",
-            "description": "Implementing performance analytics solutions to track, measure, and improve business KPIs and operational metrics.",
-            "skills": [
-              {
-                "id": "L4D2E20F",
-                "level": 4,
-                "title": "Power BI",
-                "description": "Microsoft business analytics tool"
-              },
-              {
-                "id": "L4T84189",
-                "level": 4,
-                "title": "Google Analytics",
-                "description": "Web analytics platform"
-              },
-              {
-                "id": "L4DA6R76",
-                "level": 4,
-                "title": "Datadog",
-                "description": "Monitoring and analytics platform"
-              },
-              {
-                "id": "L4WYB4P1",
-                "level": 4,
-                "title": "Grafana",
-                "description": "Observability and data visualization platform"
-              }
-            ]
-          },
-          {
-            "id": "L3JA1A20",
-            "level": 3,
-            "title": "Predictive Analytics",
-            "description": "Developing predictive models and forecasting solutions to anticipate trends, behaviors, and business outcomes.",
-            "skills": [
-              {
-                "id": "L411V1FM",
-                "level": 4,
-                "title": "Python",
-                "description": "Python programming language"
-              },
-              {
-                "id": "L44CU0K3",
-                "level": 4,
-                "title": "R",
-                "description": "Statistical programming language"
-              },
-              {
-                "id": "L44R0XV4",
-                "level": 4,
-                "title": "Scikit-learn",
-                "description": "Machine learning library"
-              },
-              {
-                "id": "L4EDC8JA",
-                "level": 4,
-                "title": "SAS",
-                "description": "Statistical analysis software"
+                "description": "Azure cost optimization and billing"
               }
             ]
           }
         ]
       },
       {
-        "id": "L28K6185",
+        "id": "L2NZWQ2D",
         "level": 2,
-        "title": "Machine Learning & AI",
-        "description": "Implementation of machine learning algorithms, artificial intelligence solutions, and advanced data science techniques.",
+        "title": "Solution & System Architecture",
+        "description": "Translate complex business requirements into resilient, scalable, and high-performing system architectures using domain-driven, event-driven, and product-focused patterns.",
         "skills": [
           {
-            "id": "L3FSL310",
+            "id": "L3HJW3J2",
             "level": 3,
-            "title": "Machine Learning Model Development",
-            "description": "Developing, training, and deploying machine learning models for classification, regression, clustering, and recommendation systems.",
+            "title": "Product & Solution Architecture",
+            "description": "Designing end-to-end systems, ensuring components meet functional and non-functional requirements"
+          },
+          {
+            "id": "L3HS9C52",
+            "level": 3,
+            "title": "Domain-Driven Design (DDD)",
+            "description": "Translating business domains into bounded contexts, aggregates, and clean models"
+          },
+          {
+            "id": "L3V5LAZD",
+            "level": 3,
+            "title": "Event-Driven / Microservices Architecture",
+            "description": "Designing systems for asynchronous communication and service decoupling",
             "skills": [
               {
-                "id": "L4VHXD7F",
+                "id": "L4R5XKSZ",
                 "level": 4,
-                "title": "Python",
-                "description": "Python programming language"
+                "title": "Apache Kafka",
+                "description": "Distributed event streaming platform"
               },
               {
-                "id": "L4ZUBE2C",
+                "id": "L4Z7BD2C",
                 "level": 4,
-                "title": "TensorFlow",
-                "description": "Machine learning framework"
+                "title": "RabbitMQ",
+                "description": "Open-source message broker"
               },
               {
-                "id": "L4SDD6AL",
+                "id": "L4ELO5DY",
                 "level": 4,
-                "title": "PyTorch",
-                "description": "Deep learning framework"
+                "title": "AWS EventBridge",
+                "description": "Serverless event bus service"
               },
               {
-                "id": "L4V42SBM",
+                "id": "L4S5YEKL",
                 "level": 4,
-                "title": "Scikit-learn",
-                "description": "Machine learning library"
+                "title": "Azure Event Hubs",
+                "description": "Big data streaming platform"
               },
               {
-                "id": "L4JND7EU",
+                "id": "L4A3TWFS",
                 "level": 4,
-                "title": "XGBoost",
-                "description": "Gradient boosting library"
+                "title": "NATS",
+                "description": "High-performance messaging system"
               }
             ]
           },
           {
-            "id": "L3NFND1N",
+            "id": "L3A918HI",
             "level": 3,
-            "title": "Natural Language Processing",
-            "description": "Implementing NLP solutions for text analysis, sentiment analysis, chatbots, and automated content generation.",
+            "title": "Scalability & Performance Design",
+            "description": "Ensure systems handle load, latency, and throughput requirements",
             "skills": [
               {
-                "id": "L4PAKDPU",
+                "id": "L4ZDTGW9",
                 "level": 4,
-                "title": "spaCy",
-                "description": "NLP library"
+                "title": "Redis",
+                "description": "In-memory data structure store"
               },
               {
-                "id": "L4LF56F8",
+                "id": "L4ZNJ9T0",
                 "level": 4,
-                "title": "NLTK",
-                "description": "Natural Language Toolkit"
+                "title": "Memcached",
+                "description": "Distributed memory caching system"
               },
               {
-                "id": "L4D7EN4T",
+                "id": "L4HHHJI5",
                 "level": 4,
-                "title": "Hugging Face Transformers",
-                "description": "Transformer models library"
+                "title": "Varnish Cache",
+                "description": "HTTP accelerator and caching proxy"
               },
               {
-                "id": "L40S6J31",
+                "id": "L4MXUR7P",
                 "level": 4,
-                "title": "OpenAI API",
-                "description": "OpenAI language models"
-              },
-              {
-                "id": "L4TR1PH2",
-                "level": 4,
-                "title": "LangChain",
-                "description": "LLM application framework"
+                "title": "AWS ElastiCache",
+                "description": "Managed in-memory caching service"
               }
             ]
           },
           {
-            "id": "L3MH7CT2",
+            "id": "L318LLVI",
             "level": 3,
-            "title": "Computer Vision Solutions",
-            "description": "Developing computer vision applications for image recognition, object detection, and automated visual inspection systems.",
+            "title": "Integration Architecture",
+            "description": "Designing integration strategies, interoperability standards and governance across applications, APIs and data platforms to ensure systems work seamlessly together",
             "skills": [
               {
-                "id": "L48E7U39",
+                "id": "L498ELSO",
                 "level": 4,
-                "title": "OpenCV",
-                "description": "Computer vision library"
+                "title": "Kong Gateway",
+                "description": "Cloud-native API gateway"
               },
               {
-                "id": "L4NMA0SP",
+                "id": "L41WGHYJ",
                 "level": 4,
-                "title": "YOLO",
-                "description": "Object detection framework"
+                "title": "Apigee",
+                "description": "Google Cloud API management platform"
               },
               {
-                "id": "L45M7CMH",
+                "id": "L472YJ6A",
                 "level": 4,
-                "title": "TensorFlow Vision",
-                "description": "TensorFlow computer vision models"
+                "title": "AWS API Gateway",
+                "description": "Managed API gateway service"
               },
               {
-                "id": "L4JHB9VA",
+                "id": "L4GU3XGV",
                 "level": 4,
-                "title": "AWS Rekognition",
-                "description": "AWS image and video analysis service"
+                "title": "Azure API Management",
+                "description": "Hybrid, multi-cloud API management"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L258HDVA",
+        "level": 2,
+        "title": "Engineering Efficiency",
+        "description": "Identify and remediate technical debt, optimise costs, and improve engineering performance to enhance reliability, scalability, and maintainability across client engineering landscapes.",
+        "skills": [
+          {
+            "id": "L3HLSGHW",
+            "level": 3,
+            "title": "FinOps Advisory",
+            "description": "Identify cost optimisation opportunities and governance approaches",
+            "skills": [
+              {
+                "id": "L46GVS4Y",
+                "level": 4,
+                "title": "CloudZero",
+                "description": "Cloud cost intelligence platform"
+              },
+              {
+                "id": "L4HJ5M11",
+                "level": 4,
+                "title": "Kubecost",
+                "description": "Kubernetes cost monitoring tool"
+              },
+              {
+                "id": "L4KX99TA",
+                "level": 4,
+                "title": "AWS Cost and Usage Report",
+                "description": "Detailed AWS spending analysis"
+              },
+              {
+                "id": "L4I0XI9W",
+                "level": 4,
+                "title": "Spot.io",
+                "description": "Cloud cost optimization platform"
               }
             ]
           },
           {
-            "id": "L3PVMPM3",
+            "id": "L3NCIGKP",
             "level": 3,
-            "title": "AI Ethics and Governance",
-            "description": "Implementing responsible AI practices including bias detection, fairness assessment, and ethical AI governance frameworks.",
+            "title": "Technical Debt Assessment",
+            "description": "Evaluate and prioritise legacy issues and remediation strategies",
             "skills": [
               {
-                "id": "L4BXX3B0",
+                "id": "L41ASF5P",
                 "level": 4,
-                "title": "Fairlearn",
-                "description": "Fairness assessment toolkit"
+                "title": "SonarQube",
+                "description": "Code quality and security analysis"
               },
               {
-                "id": "L455V4DW",
+                "id": "L41T39WE",
                 "level": 4,
-                "title": "AI Fairness 360",
-                "description": "IBM fairness toolkit"
+                "title": "CodeClimate",
+                "description": "Automated code review platform"
               },
               {
-                "id": "L4PESU8J",
+                "id": "L4MJKLBB",
                 "level": 4,
-                "title": "Model Cards",
-                "description": "Model documentation framework"
+                "title": "Snyk",
+                "description": "Security and code quality scanner"
+              },
+              {
+                "id": "L42E618S",
+                "level": 4,
+                "title": "Checkmarx",
+                "description": "Application security testing"
               }
             ]
           },
           {
-            "id": "L3W2YS8M",
+            "id": "L3A6W7DX",
             "level": 3,
-            "title": "MLOps Implementation",
-            "description": "Implementing machine learning operations including model versioning, automated testing, deployment pipelines, and monitoring systems.",
+            "title": "Engineering Performance Assessment",
+            "description": "Advise on system throughput, latency, and resilience improvements",
             "skills": [
               {
-                "id": "L4VDHZBB",
+                "id": "L4YQ445W",
                 "level": 4,
-                "title": "MLflow",
-                "description": "ML lifecycle management platform"
+                "title": "Datadog APM",
+                "description": "Application performance monitoring"
               },
               {
-                "id": "L4MQKMYN",
+                "id": "L4AEMD9A",
+                "level": 4,
+                "title": "New Relic",
+                "description": "Observability platform"
+              },
+              {
+                "id": "L4N343N6",
+                "level": 4,
+                "title": "Dynatrace",
+                "description": "Software intelligence platform"
+              },
+              {
+                "id": "L4MZ08T1",
+                "level": 4,
+                "title": "Prometheus",
+                "description": "Open-source monitoring system"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L2VC74EM",
+        "level": 2,
+        "title": "Platform Operating Model Design & Modern Ways of Working",
+        "description": "We design platform operating models that enable engineering teams to deliver at speed. From organisational structure to integration platforms and API standards, we ensure the right frameworks, tools, and governance are in place for consistent, high-quality delivery.",
+        "skills": [
+          {
+            "id": "L3CEIM6I",
+            "level": 3,
+            "title": "Federated vs Centralised Operating Models",
+            "description": "Advise on structuring engineering functions"
+          },
+          {
+            "id": "L3F389SD",
+            "level": 3,
+            "title": "Platform Governance & Standards",
+            "description": "Recommend DevOps, CI/CD, and platform standardisation approaches",
+            "skills": [
+              {
+                "id": "L4M718DI",
+                "level": 4,
+                "title": "Jenkins",
+                "description": "Open-source automation server"
+              },
+              {
+                "id": "L434NHI3",
+                "level": 4,
+                "title": "GitLab CI/CD",
+                "description": "Integrated DevOps platform"
+              },
+              {
+                "id": "L4AZSCGD",
+                "level": 4,
+                "title": "GitHub Actions",
+                "description": "Automated workflow platform"
+              },
+              {
+                "id": "L476WK6M",
+                "level": 4,
+                "title": "CircleCI",
+                "description": "Continuous integration platform"
+              },
+              {
+                "id": "L4XCYRA8",
+                "level": 4,
+                "title": "Azure DevOps",
+                "description": "Microsoft DevOps services"
+              }
+            ]
+          },
+          {
+            "id": "L3XBHXRN",
+            "level": 3,
+            "title": "API & Integration Platform Strategy",
+            "description": "Advise on platform APIs and integration frameworks",
+            "skills": [
+              {
+                "id": "L4LAZYOH",
+                "level": 4,
+                "title": "Postman",
+                "description": "API development and testing platform"
+              },
+              {
+                "id": "L4NPIK2I",
+                "level": 4,
+                "title": "Swagger/OpenAPI",
+                "description": "API specification standard"
+              },
+              {
+                "id": "L4WKG6QN",
+                "level": 4,
+                "title": "Kong",
+                "description": "Cloud-native API gateway"
+              },
+              {
+                "id": "L4WZ0G1G",
+                "level": 4,
+                "title": "Apigee",
+                "description": "API management platform"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L2XNX68C",
+        "level": 2,
+        "title": "API & Ecosystem Strategy",
+        "description": "Help clients build, govern, and scale APIs and digital ecosystems that connect partners, suppliers, and customers while supporting monetisation and growth objectives.",
+        "skills": [
+          {
+            "id": "L3QKVQZ7",
+            "level": 3,
+            "title": "API Gateway & Portal Strategy",
+            "description": "Advise on secure, discoverable, reusable APIs and developer experience",
+            "skills": [
+              {
+                "id": "L48RXUKD",
+                "level": 4,
+                "title": "Kong Developer Portal",
+                "description": "API documentation and developer portal"
+              },
+              {
+                "id": "L4VDJ2LB",
+                "level": 4,
+                "title": "Backstage",
+                "description": "Open platform for building developer portals"
+              },
+              {
+                "id": "L4HHU9DC",
+                "level": 4,
+                "title": "AWS API Gateway",
+                "description": "Managed API gateway with portal"
+              },
+              {
+                "id": "L4SCWV7W",
+                "level": 4,
+                "title": "Azure API Management Portal",
+                "description": "Developer portal for Azure APIs"
+              }
+            ]
+          },
+          {
+            "id": "L3T5XA6H",
+            "level": 3,
+            "title": "External-Facing Product APIs",
+            "description": "Recommend design and governance for product APIs"
+          },
+          {
+            "id": "L35QEFA3",
+            "level": 3,
+            "title": "Ecosystem Integration Strategy",
+            "description": "Advise on connecting partners, suppliers, and customers via secure APIs and data flows"
+          }
+        ]
+      },
+      {
+        "id": "L24W5W8J",
+        "level": 2,
+        "title": "AI-Enabled Engineering Strategy",
+        "description": "Accelerate engineering workflows and automate processes by integrating AI and optimising data/ML pipelines, helping clients innovate faster without compromising control or reliability.",
+        "skills": [
+          {
+            "id": "L3GSFHI8",
+            "level": 3,
+            "title": "AI Tooling Strategy",
+            "description": "Recommend AI-assisted development approaches",
+            "skills": [
+              {
+                "id": "L4R0WUUC",
+                "level": 4,
+                "title": "GitHub Copilot",
+                "description": "AI pair programmer"
+              },
+              {
+                "id": "L48JMOQD",
+                "level": 4,
+                "title": "Amazon CodeWhisperer",
+                "description": "AI code generator"
+              },
+              {
+                "id": "L4CIDFCK",
+                "level": 4,
+                "title": "Tabnine",
+                "description": "AI code completion tool"
+              },
+              {
+                "id": "L49KTMT1",
+                "level": 4,
+                "title": "Cursor",
+                "description": "AI-first code editor"
+              }
+            ]
+          },
+          {
+            "id": "L3ITL8QD",
+            "level": 3,
+            "title": "AI Process Automation Advisory",
+            "description": "Recommend AI-assisted development approaches"
+          },
+          {
+            "id": "L31812MK",
+            "level": 3,
+            "title": "Data/ML Pipeline Advisory",
+            "description": "Provide guidance on optimising AI/ML system data flows and training pipelines",
+            "skills": [
+              {
+                "id": "L42YLM1W",
+                "level": 4,
+                "title": "Apache Airflow",
+                "description": "Workflow orchestration platform"
+              },
+              {
+                "id": "L4MF9FB4",
                 "level": 4,
                 "title": "Kubeflow",
                 "description": "ML toolkit for Kubernetes"
               },
               {
-                "id": "L4WTYRA2",
+                "id": "L4LEQDNV",
                 "level": 4,
-                "title": "Azure ML",
-                "description": "Azure Machine Learning service"
+                "title": "MLflow",
+                "description": "ML lifecycle management"
               },
               {
-                "id": "L4A7JMNS",
+                "id": "L41A9QGX",
                 "level": 4,
-                "title": "SageMaker",
-                "description": "AWS machine learning platform"
+                "title": "Azure Machine Learning",
+                "description": "Enterprise ML service"
               },
               {
-                "id": "L4912SCX",
+                "id": "L4E3UK8B",
                 "level": 4,
-                "title": "DVC",
-                "description": "Data Version Control"
+                "title": "AWS SageMaker",
+                "description": "Build, train, and deploy ML models"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L20KO38F",
+        "level": 2,
+        "title": "Engineering Leadership & Execution",
+        "description": "Execute and lead engineering delivery, ensuring projects run efficiently, governance is lightweight but effective, and Agile/CI/CD practices are embedded. Supports shaping through to hands on delivery.",
+        "skills": [
+          {
+            "id": "L3TI50CO",
+            "level": 3,
+            "title": "Agile Delivery & Scrum Leadership",
+            "description": "Leading Agile teams, planning sprints, running ceremonies, and keeping backlogs actionable",
+            "skills": [
+              {
+                "id": "L471D8YV",
+                "level": 4,
+                "title": "Jira",
+                "description": "Project management and issue tracking"
+              },
+              {
+                "id": "L4WM9PP2",
+                "level": 4,
+                "title": "Azure Boards",
+                "description": "Agile planning and tracking"
+              },
+              {
+                "id": "L4W9EKVL",
+                "level": 4,
+                "title": "Monday.com",
+                "description": "Work operating system"
+              },
+              {
+                "id": "L4ULXQ30",
+                "level": 4,
+                "title": "ClickUp",
+                "description": "All-in-one productivity platform"
+              }
+            ]
+          },
+          {
+            "id": "L3LC36MH",
+            "level": 3,
+            "title": "Engineering Project Governance",
+            "description": "Applying project management principles tailored to engineering delivery, balancing speed and control"
+          },
+          {
+            "id": "L3K3ZK6Y",
+            "level": 3,
+            "title": "Continuous Delivery Enablement",
+            "description": "Embed CI/CD, DevOps practices, and delivery automation in live projects",
+            "skills": [
+              {
+                "id": "L4RCD4ME",
+                "level": 4,
+                "title": "ArgoCD",
+                "description": "GitOps continuous delivery tool"
+              },
+              {
+                "id": "L4O39VU7",
+                "level": 4,
+                "title": "Spinnaker",
+                "description": "Multi-cloud continuous delivery"
+              },
+              {
+                "id": "L45ZIK4F",
+                "level": 4,
+                "title": "Flux",
+                "description": "GitOps toolkit for Kubernetes"
+              },
+              {
+                "id": "L4BMD5MN",
+                "level": 4,
+                "title": "Jenkins X",
+                "description": "CI/CD for Kubernetes"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L2SGUJV7",
+        "level": 2,
+        "title": "Proof-of-Concept & Feasibility Design",
+        "description": "Rapidly scope, design, and build proofs-of-concept that validate technical feasibility, reduce risk, and deliver tangible insights before larger-scale investment.",
+        "skills": [
+          {
+            "id": "L3R3BJ0F",
+            "level": 3,
+            "title": "PoC Scoping & Success Criteria",
+            "description": "Define problems, success measures, and technical boundaries for rapid experiments"
+          },
+          {
+            "id": "L38Q61KW",
+            "level": 3,
+            "title": "Rapid Prototyping Execution Oversight",
+            "description": "Lead prototyping efforts, control scope, validate tools/platforms, and leverage engineers from delivery teams"
+          },
+          {
+            "id": "L32544U3",
+            "level": 3,
+            "title": "MVP Design Advisory",
+            "description": "Guide extensions of validated prototypes into minimum viable products for early adoption"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L1EKD454",
+    "level": 1,
+    "title": "Cloud & Platform",
+    "description": "Expertise in cloud architecture, platform engineering, and infrastructure modernisation. Encompasses multi-cloud strategies, hybrid integration, high availability design, and platform optimisation to enable scalable, resilient, and cost-effective solutions.",
+    "skills": [
+      {
+        "id": "L2947DZC",
+        "level": 2,
+        "title": "Multi-Cloud Architecture",
+        "description": "Design resilient and scalable multi-cloud and hybrid architectures that meet business needs while optimising performance, connectivity, and disaster recovery.",
+        "skills": [
+          {
+            "id": "L3D57LAU",
+            "level": 3,
+            "title": "Cloud Platform Selection",
+            "description": "Assess and select appropriate cloud providers and services based on workload and business requirements",
+            "skills": [
+              {
+                "id": "L49QHZQC",
+                "level": 4,
+                "title": "AWS",
+                "description": "Amazon Web Services cloud platform"
+              },
+              {
+                "id": "L42LZ3G3",
+                "level": 4,
+                "title": "Microsoft Azure",
+                "description": "Microsoft cloud computing platform"
+              },
+              {
+                "id": "L4N83T6Q",
+                "level": 4,
+                "title": "Google Cloud Platform",
+                "description": "Google's cloud computing services"
+              },
+              {
+                "id": "L4WSZ9Y4",
+                "level": 4,
+                "title": "Oracle Cloud Infrastructure",
+                "description": "Oracle's cloud platform"
+              },
+              {
+                "id": "L4GHZW9D",
+                "level": 4,
+                "title": "IBM Cloud",
+                "description": "IBM's cloud computing platform"
+              }
+            ]
+          },
+          {
+            "id": "L3IWYEEK",
+            "level": 3,
+            "title": "Cloud Reference Architecture Design",
+            "description": "Create reusable, standardised architecture blueprints across cloud environments",
+            "skills": [
+              {
+                "id": "L4YB7K65",
+                "level": 4,
+                "title": "AWS Well-Architected Framework",
+                "description": "AWS architecture best practices"
+              },
+              {
+                "id": "L4NRIM0V",
+                "level": 4,
+                "title": "Azure Architecture Center",
+                "description": "Azure reference architectures"
+              },
+              {
+                "id": "L4WFFMSO",
+                "level": 4,
+                "title": "Google Cloud Architecture Framework",
+                "description": "GCP design patterns and best practices"
+              },
+              {
+                "id": "L4AVQ1I9",
+                "level": 4,
+                "title": "Terraform",
+                "description": "Infrastructure as code tool"
+              }
+            ]
+          },
+          {
+            "id": "L3TNWUF9",
+            "level": 3,
+            "title": "Multi-Cloud Networking & Connectivity",
+            "description": "Design network topologies, connectivity, and integration patterns between multiple clouds",
+            "skills": [
+              {
+                "id": "L41VY4LU",
+                "level": 4,
+                "title": "AWS Transit Gateway",
+                "description": "Network transit hub for AWS"
+              },
+              {
+                "id": "L4456H7I",
+                "level": 4,
+                "title": "Azure Virtual WAN",
+                "description": "Unified wide area networking"
+              },
+              {
+                "id": "L4NY8AZW",
+                "level": 4,
+                "title": "Google Cloud Interconnect",
+                "description": "Dedicated network connections to GCP"
+              },
+              {
+                "id": "L4MEC67Z",
+                "level": 4,
+                "title": "Aviatrix",
+                "description": "Multi-cloud networking platform"
+              },
+              {
+                "id": "L435ROF5",
+                "level": 4,
+                "title": "Cisco SD-WAN",
+                "description": "Software-defined WAN solution"
+              }
+            ]
+          },
+          {
+            "id": "L3KMC9OS",
+            "level": 3,
+            "title": "Hybrid Integration Patterns",
+            "description": "Plan and implement integration strategies between on-prem and cloud systems",
+            "skills": [
+              {
+                "id": "L4UEDXGT",
+                "level": 4,
+                "title": "AWS Direct Connect",
+                "description": "Dedicated network connection to AWS"
+              },
+              {
+                "id": "L4XSGZUF",
+                "level": 4,
+                "title": "Azure ExpressRoute",
+                "description": "Private connection to Azure"
+              },
+              {
+                "id": "L4PB6BNC",
+                "level": 4,
+                "title": "VMware Cloud Foundation",
+                "description": "Hybrid cloud platform"
+              },
+              {
+                "id": "L40VRHZV",
+                "level": 4,
+                "title": "Red Hat OpenShift",
+                "description": "Hybrid cloud application platform"
+              }
+            ]
+          },
+          {
+            "id": "L3YO1R23",
+            "level": 3,
+            "title": "High Availability & Disaster Recovery Design",
+            "description": "Define architectures for reliability, redundancy, and failover across clouds",
+            "skills": [
+              {
+                "id": "L48NUL82",
+                "level": 4,
+                "title": "AWS Backup",
+                "description": "Centralized backup service"
+              },
+              {
+                "id": "L42D0TLX",
+                "level": 4,
+                "title": "Azure Site Recovery",
+                "description": "Disaster recovery service"
+              },
+              {
+                "id": "L4EO4107",
+                "level": 4,
+                "title": "Veeam",
+                "description": "Backup and disaster recovery"
+              },
+              {
+                "id": "L4XIVGB7",
+                "level": 4,
+                "title": "Zerto",
+                "description": "Cloud data management and protection"
+              },
+              {
+                "id": "L4SKDHEQ",
+                "level": 4,
+                "title": "Commvault",
+                "description": "Data protection and recovery"
               }
             ]
           }

@@ -34,12 +34,15 @@ User Browser
 ```
 skills-selector-{timestamp}/
 ├── skills-master.json       # Hierarchical skill taxonomy
-├── users-master.json        # Consolidated user profiles (generated)
-└── users/                   # Individual user profiles
+├── skill-levels-mapping.json # Skill level names configuration
+├── skill-ratings-mapping.json # Rating system configuration
+└── users/                   # Individual user skill profiles
     ├── user1@example.com.json
     ├── user2@example.com.json
     └── ...
 ```
+
+Each user's skills are stored in a separate JSON file named after their email address.
 
 ## Hierarchical Skill Model
 

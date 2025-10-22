@@ -526,7 +526,7 @@ run_initial_config() {
     
     # Step 6: Select S3 bucket for data ingestion
     print_status "Step 6: Select S3 Bucket (User Data)"
-    echo "  This bucket should contain the users-master.json file"
+    echo "  This bucket should contain the /users directory with individual user skill files"
     echo "  (Created via Skill Selector deployment)"
     local ingestion_bucket=$(select_s3_bucket "$ingestion_profile")
     print_success "Selected ingestion bucket: $ingestion_bucket"
@@ -541,7 +541,7 @@ run_initial_config() {
     print_status "Step 8: Data Ingestion"
     echo "Would you like to ingest user data now?"
     echo "  This will:"
-    echo "    - Download users-master.json from S3 bucket: $ingestion_bucket"
+    echo "    - Download user skill files from S3 bucket: $ingestion_bucket/users/"
     echo "    - Validate JSON structure"
     echo "    - Store in local database (backend/data/user_db.json)"
     echo ""

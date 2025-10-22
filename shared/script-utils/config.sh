@@ -59,7 +59,6 @@ DATA_FILES=(
     "skills-master.json:application/json"
     "skill-levels-mapping.json:application/json"
     "skill-ratings-mapping.json:application/json"
-    "users-master.json:application/json"
 )
 
 # =============================================================================

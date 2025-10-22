@@ -20,7 +20,7 @@ class SkillsApp {
             inferredRegion = restMatch[2];
         }
         this.config = {
-            bucketName: 'skills-selector-1760324372', // placeholder replaced by deploy.sh
+            bucketName: 'skills-selector-1761111418', // placeholder replaced by deploy.sh
             region: 'ap-southeast-2',       // placeholder replaced by deploy.sh
             inferredBucket,
             inferredRegion,
@@ -28,7 +28,6 @@ class SkillsApp {
             masterSkillsFile: 'skills-master.json',
             skillLevelsMappingFile: 'skill-levels-mapping.json',
             skillRatingsMappingFile: 'skill-ratings-mapping.json',
-            usersFile: 'users-master.json',
             maxRetries: 3,
             retryDelay: 1000
         };
@@ -362,16 +361,27 @@ class SkillsApp {
             this.clearEmailError();
             
             console.log('[LOAD] Starting email submission for:', email);
-            const user = await this.loadOrCreateUser(email);
-            this.state.currentUser = user;
-            console.log('[LOAD] User loaded:', { email: user.email, hasSkillsFile: !!user.skillsFile, skillsFile: user.skillsFile });
             
-            // Load existing skills if user has them
-            if (user.skillsFile) {
-                console.log('[LOAD] User has existing skills file, attempting to load:', user.skillsFile);
-                await this.loadUserSkills(user.skillsFile);
+            // Create user object
+            this.state.currentUser = {
+                email: email,
+                createdAt: new Date().toISOString()
+            };
+            
+            // Try to load existing skills file directly
+            const emailPart = email.replace(/[^a-zA-Z0-9@.-]/g, '_');
+            const skillsFilePath = `users/${emailPart}.json`;
+            
+            console.log('[LOAD] Checking for existing skills file:', skillsFilePath);
+            const skillsExist = await this.checkUserSkillsExist(skillsFilePath);
+            
+            if (skillsExist) {
+                console.log('[LOAD] Existing skills file found, loading...');
+                await this.loadUserSkills(skillsFilePath);
+                this.showToast('Welcome back!', 'success');
             } else {
-                console.log('[LOAD] No existing skills file for this user');
+                console.log('[LOAD] No existing skills file for this user - new user');
+                this.showToast('Welcome! Please select your skills below.', 'success');
             }
             
             this.showSkillsSection();
@@ -394,84 +404,15 @@ class SkillsApp {
     }
 
     /**
-     * Load or create user profile
+     * Check if user skills file exists in S3
      */
-    async loadOrCreateUser(email) {
+    async checkUserSkillsExist(skillsFilePath) {
         try {
-            console.log('[USER] Loading users list...');
-            const users = await this.loadUsersList();
-            console.log('[USER] Users list loaded, total users:', users.length);
-
-            // Attempt to find existing user
-            let user = users.find(u => u.email === email);
-
-            if (!user) {
-                console.log('[USER] New user - creating profile for:', email);
-                user = {
-                    email,
-                    skillsFile: null,
-                    createdAt: new Date().toISOString()
-                };
-                users.push(user);
-                // Try to persist – but don't fail overall if we cannot (e.g. running from local file:// or read-only hosting)
-                try {
-                    await this.saveFile(this.config.usersFile, users);
-                    this.showToast('New profile created successfully!', 'success');
-                } catch (saveErr) {
-                    console.warn('[USER] Could not persist new user list (continuing in memory only):', saveErr);
-                    this.showToast('Profile created in session (storage unavailable).', 'warning');
-                    // Fallback: store minimal info in localStorage so refresh can rehydrate (best-effort only)
-                    try {
-                        const lsKey = 'skillsApp_tempUsers';
-                        const existing = JSON.parse(localStorage.getItem(lsKey) || '[]');
-                        existing.push(user);
-                        localStorage.setItem(lsKey, JSON.stringify(existing));
-                    } catch (_) { /* ignore localStorage issues */ }
-                }
-            } else {
-                console.log('[USER] Existing user found:', { email: user.email, skillsFile: user.skillsFile, createdAt: user.createdAt });
-                this.showToast('Welcome back!', 'success');
-            }
-            return user;
+            const response = await this.fetchWithRetry(skillsFilePath);
+            return response.ok;
         } catch (error) {
-            console.error('[USER ERROR] Error loading/creating user (non-fatal for new session):', error);
-            // As a last resort, allow a transient in-memory user so UI continues
-            const fallbackUser = { email, skillsFile: null, createdAt: new Date().toISOString(), transient: true };
-            this.showToast('Running in temporary mode (data not persisted).', 'warning');
-            return fallbackUser;
-        }
-    }
-
-    /**
-     * Load users list (gracefully handle 404 or invalid JSON)
-     */
-    async loadUsersList() {
-        try {
-            const response = await this.fetchWithRetry(this.config.usersFile);
-            if (response.ok) {
-                try {
-                    const users = await response.json();
-                    if (Array.isArray(users)) return users;
-                    return [];
-                } catch (parseErr) {
-                    console.warn('Could not parse users-master.json, starting fresh.', parseErr);
-                    return [];
-                }
-            } else if (response.status === 404) {
-                // File not yet created – treat as empty list
-                return [];
-            } else {
-                console.warn('Unexpected status loading users file:', response.status);
-                return [];
-            }
-        } catch (err) {
-            console.warn('Failed to fetch users file (network/permission). Using empty list.', err);
-            // Try localStorage fallback
-            try {
-                const ls = JSON.parse(localStorage.getItem('skillsApp_tempUsers') || '[]');
-                if (Array.isArray(ls)) return ls;
-            } catch (_) { /* ignore */ }
-            return [];
+            console.log('[CHECK] Error checking for skills file:', error);
+            return false;
         }
     }
 
@@ -1333,14 +1274,9 @@ class SkillsApp {
             };
             
             // Save skills file (will overwrite existing file)
-            console.log('[SAVE-SKILLS] Step 1: Saving skills file...');
+            console.log('[SAVE-SKILLS] Saving skills file...');
             await this.saveFile(objectKey, dataWithTimestamp);
             console.log('[SAVE-SKILLS] Skills file saved successfully');
-            
-            // Update user record with skills file reference
-            console.log('[SAVE-SKILLS] Step 2: Updating users-master.json...');
-            await this.updateUserSkillsFile(objectKey);
-            console.log('[SAVE-SKILLS] users-master.json updated successfully');
             
             // Reset unsaved changes flag
             this.state.hasUnsavedChanges = false;
@@ -1381,55 +1317,6 @@ class SkillsApp {
         }
         
         return flatStructure;
-    }
-
-    /**
-     * Update user record with skills file reference
-     */
-    async updateUserSkillsFile(filename) {
-        try {
-            console.log('[UPDATE] Starting updateUserSkillsFile with filename:', filename);
-            console.log('[UPDATE] Current user email:', this.state.currentUser.email);
-            
-            // Load current users list
-            const response = await this.fetchWithRetry(this.config.usersFile);
-            let users = [];
-            if (response && response.ok) {
-                try { 
-                    users = await response.json(); 
-                    console.log('[UPDATE] Loaded users-master.json, total users:', users.length);
-                } catch (_) { 
-                    console.warn('[UPDATE] Failed to parse users-master.json');
-                    users = []; 
-                }
-            } else {
-                console.warn('[UPDATE] Failed to fetch users-master.json, status:', response?.status);
-            }
-
-            // Ensure current user exists in list
-            let user = users.find(u => u.email === this.state.currentUser.email);
-            if (!user) {
-                console.log('[UPDATE] User not found in list, creating new entry');
-                user = { email: this.state.currentUser.email, createdAt: new Date().toISOString(), skillsFile: null };
-                users.push(user);
-            } else {
-                console.log('[UPDATE] User found in list, current skillsFile:', user.skillsFile);
-            }
-
-            user.skillsFile = filename;
-            user.lastUpdated = new Date().toISOString();
-            console.log('[UPDATE] Updated user object:', { email: user.email, skillsFile: user.skillsFile, lastUpdated: user.lastUpdated });
-
-            console.log('[UPDATE] Attempting to save users-master.json...');
-            await this.saveFile(this.config.usersFile, users);
-            console.log('[UPDATE] users-master.json saved successfully');
-            
-            this.state.currentUser.skillsFile = filename;
-            console.log('[UPDATE] State updated, currentUser.skillsFile:', this.state.currentUser.skillsFile);
-        } catch (error) {
-            console.error('[UPDATE ERROR] Error updating user skills file reference:', error);
-            throw error;
-        }
     }
 
     /**

@@ -32,8 +32,9 @@ Default file locations in the S3 bucket:
 ```javascript
 const SKILLS_MASTER_KEY = 'skills-master.json';
 const USERS_FOLDER = 'users/';
-const USERS_MASTER_KEY = 'users-master.json';
 ```
+
+User skills are stored as individual files: `users/<email>.json`
 
 **To change paths**: Update these constants in `app.js`.
 

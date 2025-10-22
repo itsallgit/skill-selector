@@ -99,7 +99,7 @@ deploy_files() {
 
 # Deploy to existing bucket (preserving user data)
 deploy_to_existing_bucket() {
-    print_status "Deploying to existing bucket (preserving users-master.json and /users directory)..."
+    print_status "Deploying to existing bucket (preserving /users directory)..."
     
     # Deploy web application files
     for file_entry in "${SKILL_SELECTOR_FILES[@]}"; do
@@ -109,21 +109,16 @@ deploy_to_existing_bucket() {
             --profile "$AWS_PROFILE" 2>/dev/null || true
     done
     
-    # Deploy data files (excluding users-master.json to preserve existing)
+    # Deploy all data files
     for file_entry in "${DATA_FILES[@]}"; do
         IFS=':' read -r file content_type <<< "$file_entry"
-        
-        # Skip users-master.json to preserve existing user data
-        if [ "$file" = "users-master.json" ]; then
-            continue
-        fi
         
         aws s3 cp "$DATA_DIR/$file" "s3://$BUCKET_NAME_SKILL_SELECTOR/$file" \
             --content-type "$content_type" \
             --profile "$AWS_PROFILE" 2>/dev/null || true
     done
     
-    print_success "Files deployed (users-master.json and /users directory preserved)"
+    print_success "Files deployed (/users directory preserved)"
 }
 
 # =============================================================================

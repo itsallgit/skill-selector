@@ -1,0 +1,63 @@
+{
+    "userEmail": "test09@email.com",
+    "selectedSkills": [
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2XNX68C",
+            "l3Id": "L3QKVQZ7",
+            "l4Ids": [
+                "L48RXUKD",
+                "L4HHU9DC",
+                "L4SCWV7W"
+            ],
+            "rating": 1
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2XNX68C",
+            "l3Id": "L35QEFA3",
+            "l4Ids": [],
+            "rating": 1
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2XNX68C",
+            "l3Id": "L3T5XA6H",
+            "l4Ids": [],
+            "rating": 3
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L24W5W8J",
+            "l3Id": "L3GSFHI8",
+            "l4Ids": [
+                "L4R0WUUC",
+                "L48JMOQD",
+                "L49KTMT1"
+            ],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2SGUJV7",
+            "l3Id": "L3R3BJ0F",
+            "l4Ids": [],
+            "rating": 1
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2SGUJV7",
+            "l3Id": "L38Q61KW",
+            "l4Ids": [],
+            "rating": 1
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2SGUJV7",
+            "l3Id": "L32544U3",
+            "l4Ids": [],
+            "rating": 1
+        }
+    ],
+    "lastUpdated": "2025-10-22T04:45:49.585Z"
+}

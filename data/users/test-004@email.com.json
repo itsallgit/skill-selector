@@ -1,0 +1,92 @@
+{
+    "userEmail": "test-004@email.com",
+    "selectedSkills": [
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L24W5W8J",
+            "l3Id": "L31812MK",
+            "l4Ids": [
+                "L4E3UK8B",
+                "L42YLM1W"
+            ],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2NZWQ2D",
+            "l3Id": "L3A918HI",
+            "l4Ids": [
+                "L4HHHJI5",
+                "L4ZNJ9T0"
+            ],
+            "rating": 3
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L24W5W8J",
+            "l3Id": "L3GSFHI8",
+            "l4Ids": [
+                "L48JMOQD",
+                "L49KTMT1"
+            ],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2XNX68C",
+            "l3Id": "L35QEFA3",
+            "l4Ids": [],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2SGUJV7",
+            "l3Id": "L3R3BJ0F",
+            "l4Ids": [],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L29OUCH1",
+            "l3Id": "L3UIM7G5",
+            "l4Ids": [],
+            "rating": 1
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2SGUJV7",
+            "l3Id": "L32544U3",
+            "l4Ids": [],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L25PJVZM",
+            "l3Id": "L3PY79UU",
+            "l4Ids": [
+                "L4UEPWRG"
+            ],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2VC74EM",
+            "l3Id": "L3XBHXRN",
+            "l4Ids": [
+                "L4WZ0G1G",
+                "L4LAZYOH"
+            ],
+            "rating": 2
+        },
+        {
+            "l1Id": "L1AIINAX",
+            "l2Id": "L2VC74EM",
+            "l3Id": "L3F389SD",
+            "l4Ids": [
+                "L4AZSCGD"
+            ],
+            "rating": 3
+        }
+    ],
+    "lastUpdated": "2025-10-22T05:22:19.856712Z"
+}
